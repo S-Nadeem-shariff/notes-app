@@ -1,16 +1,39 @@
-# React + Vite
+# QuickNotes - React Notes Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive note-taking application built with **React JS**, **Tailwind CSS (v4)**, and **Vite**. All data persists locally in the browser via `localStorage`.
 
-Currently, two official plugins are available:
+🚀 **Live Demo:** [https://quicknotes-taking-app.netlify.app](https://quicknotes-taking-app.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📝 **Create & Edit Notes:** Rich note creation with titles, descriptions, and custom tags.
+- 📌 **Pin Notes:** Keep important notes pinned at the top of your workspace.
+- 🏷️ **Tag Management & Filtering:** Organize notes using tags and filter notes dynamically by tag.
+- 🔍 **Real-Time Search:** Search through notes by title, body content, or assigned tags.
+- 🗄️ **Archive & Trash Management:** Archive notes to keep your workspace clean, or move notes to Trash with restore/permanent deletion options.
+- 💾 **Local Storage Persistence:** Automatically saves all your notes locally so no data is lost on page refresh.
+- 📱 **Responsive Design:** Styled using Tailwind CSS for clean layout across mobile, tablet, and desktop views.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend Library:** React JS (Vite)
+- **Styling:** Tailwind CSS v4
+- **Icons:** Lucide React / Heroicons
+- **Deployment:** Netlify
+
+---
+
+## 🚀 Local Setup & Installation
+
+Follow these steps to run the project locally on your machine:
+
+1. **Clone the repository:**
+```bash
+git clone https://github.com/S-Nadeem-shariff/notes-app.git
+cd notes-app
+npm install
+npm run dev
